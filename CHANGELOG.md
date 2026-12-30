@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (release candidate)
+## 1.0.0
 
 - Full interactive dashboard and dedicated workspace.
 - Five static website templates, including landing and blog.

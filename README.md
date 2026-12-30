@@ -6,9 +6,9 @@ workspace, static website templates, a localhost preview, Git helpers,
 guided setup, GitHub publishing, credential checks and local source backups.
 No third-party Python packages, root access or paid subscription are required.
 
-**Release:** 1.0.0 release candidate. Versions 0.1 and 0.2 passed automated tests
+**Release:** 1.0.0. Versions 0.1 and 0.2 passed automated tests
 on a Poco X6 Pro. The complete 1.0 release passes 30 automated tests on
-Linux/Python 3.12; the final Android validation is pending. Live GitHub
+Linux/Python 3.12; Android validation passed. Live GitHub
 operations and package installs are mocked in automated tests. Unofficial
 project; not affiliated with Termux or GitHub.
 
