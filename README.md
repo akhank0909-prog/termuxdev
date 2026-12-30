@@ -1,5 +1,13 @@
 # TermuxDev
 
+![TermuxDev — Build from your phone](assets/banner.png)
+
+[![Tests](https://github.com/akhank0909-prog/termuxdev/actions/workflows/tests.yml/badge.svg)](https://github.com/akhank0909-prog/termuxdev/actions/workflows/tests.yml)
+[![Release](https://img.shields.io/github/v/release/akhank0909-prog/termuxdev?color=24966a)](https://github.com/akhank0909-prog/termuxdev/releases/latest)
+[![MIT License](https://img.shields.io/badge/license-MIT-24966a)](LICENSE)
+
+[Quick start](#installation-termux) · [First session](docs/first-session.md) · [Watch the demo](assets/demo.mp4) · [Report a bug](https://github.com/akhank0909-prog/termuxdev/issues/new/choose) · [Contribute](CONTRIBUTING.md)
+
 **Build websites from your phone.** TermuxDev is an independent, lightweight
 Python toolkit for beginners using Termux on Android. It combines a project
 workspace, static website templates, a localhost preview, Git helpers,
@@ -11,6 +19,15 @@ on a Poco X6 Pro. The complete 1.0 release passes 30 automated tests on
 Linux/Python 3.12; Android validation passed. Live GitHub
 operations and package installs are mocked in automated tests. Unofficial
 project; not affiliated with Termux or GitHub.
+
+## What you can do
+
+| Create | Run | Learn and manage |
+| --- | --- | --- |
+| Five starter website templates | Localhost preview | Guided setup and command explanations |
+| Dedicated project workspace | Git and GitHub helpers | Best-effort credential audit and source backups |
+
+**31-second demo:** [Watch or download the terminal walkthrough](assets/demo.mp4). The demo uses real TermuxDev output captured on Linux, with shortened paths and annotated captions; Android validation was performed separately. 
 
 ## Installation (Termux)
 
@@ -169,3 +186,16 @@ For the final Android release checklist see [RELEASE-CHECKLIST.md](RELEASE-CHECK
 For contribution guidelines see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 MIT licensed. Contributions are welcome.
+
+## Help make TermuxDev better
+
+New to mobile development? Please try the quick start, then share a short
+[feedback report](https://github.com/akhank0909-prog/termuxdev/issues/new/choose).
+Tell us your Android version, what you tried and where you got stuck. Do
+not include private paths, credentials, or personal information.
+
+Experienced developers can help with reproducible bugs, documentation,
+accessibility, additional tests and device compatibility. See
+[CONTRIBUTING.md](CONTRIBUTING.md) for the contribution process.
+
+TermuxDev is an independent community project, not an official Termux tool.
